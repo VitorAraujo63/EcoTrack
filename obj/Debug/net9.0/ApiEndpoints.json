@@ -1,0 +1,129 @@
+[
+  {
+    "ContainingType": "EcoTrackAPI.Controllers.RecursosController",
+    "Method": "GetAll",
+    "RelativePath": "api/Recursos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoTrackAPI.Controllers.RecursosController",
+    "Method": "GetById",
+    "RelativePath": "api/Recursos/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoTrackAPI.Controllers.RecursosController",
+    "Method": "Delete",
+    "RelativePath": "api/Recursos/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoTrackAPI.Controllers.RecursosController",
+    "Method": "UpdateNome",
+    "RelativePath": "api/Recursos/{id}/nome",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "EcoTrackAPI.DTOs.UpdateNomeDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoTrackAPI.Controllers.RecursosController",
+    "Method": "CreateAgua",
+    "RelativePath": "api/Recursos/agua",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "EcoTrackAPI.DTOs.CreateAguaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoTrackAPI.Controllers.RecursosController",
+    "Method": "GetAlertas",
+    "RelativePath": "api/Recursos/alertas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "limite",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoTrackAPI.Controllers.RecursosController",
+    "Method": "CreateEnergia",
+    "RelativePath": "api/Recursos/energia",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "EcoTrackAPI.DTOs.CreateEnergiaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EcoTrackAPI.Controllers.RecursosController",
+    "Method": "AddLeitura",
+    "RelativePath": "api/Recursos/leitura",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "EcoTrackAPI.DTOs.CreateLeituraDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
